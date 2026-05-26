@@ -1,0 +1,21 @@
+# Maven build output
+backend/target/
+
+# Node modules (too large to push)
+frontend/node_modules/
+frontend/build/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+*.log
+
+# Environment secrets
+.env
